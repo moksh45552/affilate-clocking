@@ -1,0 +1,34 @@
+/* Smart Affiliate Links – admin styles */
+.sal-req { color: #d63638; }
+.sal-muted { color: #646970; }
+.sal-code { font-size: 12px; }
+.sal-form .sal-short { max-width: 520px; margin-right: 6px; }
+.sal-form #sal_slug { margin-left: 2px; }
+
+.sal-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; line-height: 1.6; background: #f0f0f1; color: #50575e; white-space: nowrap; }
+.sal-badge--ok { background: #e7f6ec; color: #116329; }
+.sal-badge--bad { background: #fcf0f1; color: #b32d2e; }
+
+.column-sal_short { width: 230px; }
+.column-sal_clicks, .column-sal_redirect { width: 90px; }
+.column-sal_health { width: 110px; }
+
+.sal-wrap .sal-card { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 16px 20px; margin: 16px 0; max-width: 1100px; }
+.sal-wrap .sal-card h2 { margin-top: 0; }
+.sal-check-table { margin-top: 12px; max-width: 700px; }
+
+.sal-filters { display: flex; gap: 8px; align-items: center; margin: 12px 0; }
+.sal-stats { display: flex; gap: 16px; flex-wrap: wrap; max-width: 1100px; }
+.sal-stat { flex: 1 1 200px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 14px 18px; }
+.sal-stat span { display: block; color: #646970; font-size: 13px; }
+.sal-stat strong { display: block; font-size: 28px; line-height: 1.3; }
+
+.sal-chart { display: flex; align-items: flex-end; gap: 2px; height: 180px; border-bottom: 1px solid #dcdcde; }
+.sal-bar { flex: 1; min-height: 1px; background: #2271b1; border-radius: 2px 2px 0 0; }
+.sal-bar:hover { background: #135e96; }
+.sal-chart-axis { display: flex; justify-content: space-between; color: #646970; font-size: 12px; margin-top: 4px; }
+
+.sal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; max-width: 1142px; }
+.sal-grid .sal-card { margin: 0; }
+.sal-wrap td.num, .sal-wrap th.num { text-align: right; width: 90px; }
+.sal-ref { word-break: break-all; }
